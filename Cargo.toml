@@ -12,3 +12,6 @@ categories = ["email"]
 [dependencies]
 lettre = { version = "0.11", features = ["tokio1-native-tls", "native-tls", "builder", "smtp-transport", "serde"] }
 
+[patch.crates-io]
+ar_archive_writer = { path = "vendor/ar_archive_writer" }
+
