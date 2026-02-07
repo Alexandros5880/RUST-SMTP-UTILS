@@ -8,6 +8,7 @@ repository = "https://github.com/Alexandros5880/RUST-SMTP-UTILS"
 readme = "README.md"
 keywords = ["smtp", "email", "lettre", "mail"]
 categories = ["email"]
+exclude = [".env", ".env.*"]
 
 [dependencies]
 lettre = { version = "0.11", features = ["tokio1-native-tls", "native-tls", "builder", "smtp-transport", "serde"] }
